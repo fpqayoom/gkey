@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Base theme of the programmatically built settings screens (see the
+       ui package). The screens paint their own colors; this only provides
+       the right dialog and widget flavor. Dark variant: values-night. -->
+  <style name="ModernTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowActionBar">false</item>
+    <item name="android:forceDarkAllowed">false</item>
+  </style>
+</resources>

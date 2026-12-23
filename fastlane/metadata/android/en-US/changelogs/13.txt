@@ -1,0 +1,5 @@
+New: smarter autocorrect (Off / Mild / Aggressive) that learns from you
+New: personal dictionary, next-word prediction and incognito mode
+New: text shortcuts (type "omw", get "On my way!")
+New: modern settings home and Theme Studio with live preview, palettes and custom colors
+New: backup and restore of all settings to a file

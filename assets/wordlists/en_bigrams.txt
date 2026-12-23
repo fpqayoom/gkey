@@ -1,0 +1,149 @@
+# Common word pairs used to seed next-word prediction before the keyboard has
+# learned anything from you. Format: "word next1 next2 next3" (most likely first).
+# Lines starting with # are ignored. Your own typing always ranks above these.
+i am have will
+i'm not going sure
+i'll be see try
+i've been got never
+i have a to been
+i will be not try
+i don't know think want
+i can't wait believe do
+i think i that it's
+i want to a you
+i need to a you
+i love you it this
+i know you that what
+i was just going so
+you are the not a
+you can do get also
+you have to a been
+you know what the that
+you too so are
+you're welcome right the
+we are going not the
+we can do go get
+we will be see have
+we need to a more
+they are not the going
+they have a been to
+he is a not the
+she is a not the
+it is a not the
+it's a not the
+it was a the so
+this is a the not
+that is a the why
+that's a what the
+there is a no a
+there are no many a
+what is the your a
+what are you the we
+what do you we i
+what time is do are
+what a great day nice
+how are you things is
+how is it your the
+how do you i we
+how much is does do
+how about you we if
+where are you is do
+where is the my it
+when are you we is
+when is the it your
+why are you is do
+why not do just try
+who is the that this
+can you please help tell
+can i have get ask
+could you please help tell
+would you like be mind
+will you be come please
+do you have know want
+do not forget worry have
+did you get see know
+are you ok there coming
+is there a any no
+is it ok possible true
+have a great good nice
+have you seen been ever
+has been a the very
+had a great good lot
+thank you so for very
+thanks for the your a
+thanks a lot so for
+good morning to everyone sir
+good night to sleep everyone
+good evening to everyone sir
+good luck with to on
+good job on with man
+good to see know hear
+see you later soon tomorrow
+see you at in on
+talk to you me him
+talk to later soon
+let me know see check
+let's go to do get
+let us know see do
+please let me do send
+please send me the it
+going to be the have
+want to go be see
+need to go be get
+have to go be do
+looking forward to the
+in a few minute while
+at home work least
+to the end next point
+for the first next most
+with you in the a
+and then i we the
+and i will am think
+but i don't think can
+but it's not a the
+so i will am can
+if you want have can
+if i can have don't
+because i of it you
+just a little bit few
+just wanted to say know
+one of the my them
+one more time thing day
+the best way thing of
+the first time one day
+the same time as thing
+the next day time one
+happy birthday to my
+happy new year to
+merry christmas to and
+happy eid to mubarak
+eid mubarak to and
+assalamualaikum how brother sir
+inshallah we i see
+mashallah very so you
+call me back when later
+call you later back when
+message me if when later
+come here to on back
+go to the bed sleep
+back to the work you
+right now i we you
+see you tomorrow then soon
+miss you so too a
+love you too so more
+sorry for the that my
+sorry i i'm to
+excuse me sir please
+no problem at i thanks
+no worries at about
+yes i please sir of
+okay i thanks sure so
+ok i thanks sure so
+as soon well much
+in the a my
+on the my a
+to be the a get
+of course the all
+for the you me a
+with you the a my
+a lot few little bit
